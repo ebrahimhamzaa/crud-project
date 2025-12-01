@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD tow</title>
+    <!--bootstrap-->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!--css file-->
+    <link rel="stylesheet" href="css/style.css">
+    <!--font Awesome-->
+    <link rel="stylesheet" href="css/all.min.css">
+   <style>
+    
+   </style>
+</head>
+<body class="bg-light">
+    <div class="container py-5 border vh-100">
+        <h2 class="mb-4 text-center">إدارة منتجات المخزن</h2>
+        <form class="row" action="" onsubmit="handleSubmit(event)">
+            <div class="col-md-2 mb-4">
+                <input type="text" id = "name" placeholder="اسم المنتج" class="form-control">
+            </div>
+            <div class="col-md-2 mb-4">
+                <input type="number" id = "price" placeholder="سعر المنتج" class="form-control">
+            </div>
+            <div class="col-md-2 mb-4">
+                <input type="number" id = "quantity" placeholder=" الكميه" class="form-control">
+            </div>
+            <div class="col-md-2 mb-4">
+                <input type="text" id = "category" placeholder=" التصنيف" class="form-control">
+            </div>
+
+            <div class="col-md-2">
+                <button type="submit" id="addBtn" class="btn btn-primary w-100 ">إضافة</button>
+            </div>
+        </form>
+         
+
+        <input oninput="search()" type="text" id="searchInput" class="form-control" placeholder="serchProduct" >
+
+
+
+        <table class="table mt-5  table-striped text-center   table-bordered ">
+            <thead>
+               <tr>
+                 <th>#</th>
+                <th>الإسم</th>
+                <th>السعر</th>
+                <th>الكميه</th>
+                <th>التصنيف</th>
+                <th>إجراءات</th>
+               </tr>
+            </thead>
+            <tbody id="tBody">
+               
+
+            </tbody>
+
+        </table>
+
+
+    </div>
+    
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
